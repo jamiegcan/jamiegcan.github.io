@@ -1,7 +1,7 @@
 ---
 layout: default
 title: My quick guide to concrete actions towards DE&I
-description: These notes are in the public domain, so feel free to share them with or without credit!
+description: These notes are in the public domain, so feel free to share them with or without credit.
 ---
 
 ## Ask instead of assuming!
@@ -20,13 +20,13 @@ description: These notes are in the public domain, so feel free to share them wi
 
 ## Be inclusive towards all levels of ability
 
-* Use more objective and neutral words when referring to disabilities instead of words that feel stigmatizing or condescending.
-* Avoid using disability-based words in negative contexts such as insults, when the disability itself isn't meant.
-* If a disabled individual uses or prefers specific words to refer to their own disability, use them and stick to those words.
-* Remember that some disabilities are hidden, and they deserve to be accommodated the same way as physical disabilities.
 * Make or provide videos with subtitles.
 * Make or provide images with alt text and image descriptions. If information can be presented in text form, just write it simply in text form.
 * Write as clearly and concisely as possible.
+* Remember that some disabilities are hidden, and they deserve to be accommodated the same way as physical disabilities.
+* If a disabled individual uses or prefers specific words to refer to their own disability, use them and stick to those words.
+* Use more objective and neutral words when referring to disabilities instead of words that feel stigmatizing or condescending.
+* Avoid using disability-based words in negative contexts such as insults, when the disability itself isn't meant.
 
 ## Be inclusive towards all needs and preferences
 
@@ -45,4 +45,4 @@ description: These notes are in the public domain, so feel free to share them wi
 * If you did intend to refer to them and the accident hurt them, then apologize in a way that is comfortable for them.
 * Don't beat yourself too hard over accidents.
 
-Read more details about each point in my [DE&I Notes](./dei-notes.md)!
+Read more details about each point in my [DE&I Notes](./dei-notes.md).

@@ -1,18 +1,26 @@
 ---
 layout: default
-title: My notes on diversity, equity and inclusion (DE&I)
-description: These notes are in the public domain, so feel free to share them with or without credit!
+title: My notes on diversity, equity, and inclusion (DE&I)
+description: These notes are in the public domain, so feel free to share them with or without credit.
 ---
+
+*Note: DE&I goes by many names and has been "rebranded" by several businesses, although it can be argued that such "rebrandings" serve the businesses' image more than the communities that DE&I seeks to serve. This page uses "DE&I" for the sake of consistency.*
 
 I have seen businesses who repeatedly use DE&I as a marketing tool but never really showed concrete actions towards making marginalized communities more visible and safe.
 
 Meanwhile, I have met individuals who never claimed to be active with DE&I or any other social responsibility efforts, and yet they are more inclusive in practice than the businesses above, only because they act to make their marginalized colleagues more comfortable in their own spaces.
 
-**DE&I initiatives should work for the benefit of marginalized individuals and not only for the benefit of businesses.** It is not just a marketing tool—it is an expectation to treat everyone with respect and to judge them by what they do instead of what they are.
+**DE&I initiatives should work for the benefit of marginalized individuals and not only for the benefit of businesses.** It is not just a marketing tool—it was not even meant to be one. Rather, it is an expectation to treat anyone and everyone with respect, and to judge them by what they *do* instead of what they *are*.
 
-**DE&I initiatives are not a "waste of time" as others might claim, and are in fact a productive use of time.** I know from experience that the waste of time and energy comes from marginalized individuals trying to ask for basic respect or justifying their existence, doubting themselves, shutting themselves off from others as a form of self-defense, or even sabotaging themselves, others, and/or the organization out of represeed anger. Any of these should no longer be a concern to anyone, marginalized or not. This time and energy can be better spent doing actual work for themselves and for the organization.
+**DE&I initiatives are not a "waste of time" as others might claim, and are in fact a productive use of time.** I know from experience that the waste of time and energy comes from marginalized individuals trying to ask for basic respect or explain their existence, doubting themselves, shutting themselves off from others as a form of self-defense, or even sabotaging themselves, others, and/or the organization out of repressed anger.
 
-Therefore, I would like to share some actionable and impactful DE&I initiatives that professionals can do to benefit both their organizations and marginalized individuals as a whole.
+Any of these should no longer be a concern to anyone, marginalized or not. This time and energy can be better spent doing actual work for themselves and for the organization.
+
+Therefore, I have compiled some **notes about actionable and impactful DE&I initiatives** that everyone can do to benefit both their organizations, social circles, and marginalized individuals as a whole.
+
+These used to be a set of private, unorganized notes, but I decided to organize and publish them publicly so that they're easier to share. My wording is intentionally direct to the point because I have learned (the hard way) that some meaning is lost whenever we beat around the bush and most people (including myself) learn more when things are said direct to the point.
+
+**This is by no means a comprehensive guide, and this is not meant to be a single source of truth for anyone including myself. We are all encouraged to keep an open mind and seek out diverse, well-meaning perspectives.**
 
 These notes come both from my own experiences as a marginalized person and my observations from meeting other marginalized individuals, similar and different from me, both inside and outside the workplace.
 
@@ -23,7 +31,7 @@ These notes come both from my own experiences as a marginalized person and my ob
 
 I also recognize that my knowledge is limited like everyone else's, and I may not have covered a topic completely or correctly. Feel free to send me comments and suggestions on these notes through any of the links in my [home page](./index.md).
 
-Continue reading for an in-depth explanation behind inclusive actions, or start with the [**quick guide**](./dei-quick-guide.md)!
+Continue reading for an in-depth explanation behind inclusive actions, or start with the [**quick guide**](./dei-quick-guide.md).
 
 ## Ask instead of assuming!
 
@@ -59,7 +67,7 @@ Discussions about personal identity can also be potentially sensitive. This incl
 * family, ethnic, and immigration background
 * sexual orientation
 * gender identity and expression (outside of preferred name, pronouns, and terms of address)
-* relationship status
+* relationship and civil status
 
 The degree of openness of every individual to each aspect of their identity varies, so it's best to ask first if they're okay with discussing a certain topic.
 
@@ -73,7 +81,7 @@ Do not ask potentially invasive questions about why it makes them uncomfortable,
 
 The first step towards inclusion is recognizing individuals as they *are* and not as *you thought they are*.
 
-You might encounter individuals who explicitly come out as transgender ("My name is Patricio and I am in fact a boy, even if you didn't meet me that way") or want to be referred to using different names, pronouns and/or words than the one you were used to ("I feel weirded out at being called 'Sir Guilherme', can you please just use 'Guilherme' from now on?").
+You might encounter individuals who explicitly come out as transgender ("My name is Patricio and I am in fact a boy, even if you didn't meet me that way") or want to be referred to using different names, pronouns and/or words than the one you were used to ("I feel weirded out at being called 'Mr. Singh', can you please just call me 'Singh' from now on?").
 
 Listen carefully to how they describe themselves and how they want to be called. Take their words as they are to avoid misinterpretations.
 
@@ -83,17 +91,17 @@ Even if individuals aren't transgender or non-binary, it's still important to no
 
 ### Use *they*, *them*, *their*, *theirs* and *themselves* (or *themself*), or avoid pronouns altogether, to refer to a single individual with an unspecified, unknown, or irrelevant gender.
 
-Be conscious that not everyone wants to be referred using the binary pronouns *she/her/hers/herself* and *he/him/his/himself*, so using "he or she", "his/her", and its variations is inaccurate and grammatically awkward.
+Be conscious that not everyone wants to be referred to using the binary pronouns *she/her/hers/herself* and *he/him/his/himself*, so using "he or she", "his/her", and its variations is inaccurate and grammatically awkward.
 
 Individuals with gender identities that are neither exclusively feminine ("woman") nor exclusively masculine ("man") have existed in many cultures, including indigenous and pre-colonial ones.
 
-By using gender-neutral pronouns and words, you affirm the existence and importance of these cultures that were forcibly erased by colonizers who imposed binary gender identities and stereotypes. Being gender-sensitive is also being culturally sensitive.
+By using gender-neutral pronouns and words, you affirm the existence and importance of these cultures that were violently erased by colonizers who imposed binary gender identities and stereotypes. Being gender-sensitive is also being culturally sensitive.
 
 ### If you do not know someone, do not assume their pronouns based on their name alone.
 
 Individual names are ungendered on their own; it's the language and culture that assigns names to certain genders. For example, "Andrea" is a feminine name in English-speaking cultures, while it is a masculine name in Italian-speaking cultures.
 
-If we are not familiar with a certain culture, say Iraqi culture, then we cannot accurately guess how names from that culture, say "Tahir", are gendered. Some individuals therefore resort to assuming pronouns based on how "feminine" or "masculine" the name sounds to them.
+If we are not familiar with a certain culture, say East Asian culture, then we cannot accurately guess how names from that culture, say "Kan Chi", are gendered. Some individuals therefore resort to assuming pronouns based on how "feminine" or "masculine" the name sounds to them.
 
 Other names in English-speaking cultures, like "Sam" and "Alex", are considered gender-neutral. Some individuals resort to assuming pronouns based on friends, relatives, celebrities, or others they know who have the same names.
 
@@ -108,9 +116,9 @@ Instead of guessing whether to use "she" or "he" on an individual, try the follo
 
 * Use gender-neutral pronouns: *they*, *them*, *their*, *theirs* and *themselves* (or *themself*). For example: "I've only read about Andrea in emails; I think *they* come from Europe."
 * Rephrase to avoid pronouns. For example: "Does anyone know Alex Fournier? *This person* left a lunch box with *this name* in the pantry."
-* Look up their LinkedIn profile. (Tip: LinkedIn allows users to declare their pronouns.)
 * Observe what pronouns others use to refer to an individual, if the other people already know that individual.
-* Ask the individual.
+* If possible, ask the individual.
+* If stalking is not a concern, look up their social media profile. Some individuals share their pronouns in their social media bios, and some social media have a dedicated feature that allows their users to set their pronouns.
 
 ### Use gender-neutral words to address a group of individuals with mixed genders.
 
@@ -129,7 +137,7 @@ Recommended alternatives include:
 * "hello team"
 * "dear client", "dear customer"
 * "the IT folks", "the IT people"
-* using the name of the team, group, or organization itself to refer to them ("dear hiring committee" or "the software development team")
+* using the name of the team, group, or organization itself to refer to them ("dear hiring committee" or "the software dev team")
 
 If you are absolutely sure that everyone in the group you're addressing would use certain gendered terms to refer to themselves and are comfortable with it, then you can adjust your vocabulary accordingly. For example, you can say "hello ladies" to a group of trans women who prefer feminine terms.
 
@@ -144,60 +152,9 @@ To better reflect this objective reality, start saying:
 * "pregnancy leave" instead of "maternity leave" and
 * "pregnant employees", "pregnant individuals", or "pregnant people" instead of "pregnant women" for general discussion of these benefits.
 
-The usual gendered terms can be used for specific pregnant individuals who are actually women (for example: "Sofía is on maternity leave"). When a pregnant individual requests for gender-neutral or masculine terms, we should respect this as well (for example: "CJ is on an extended parental leave").
+The usual gendered terms can be used for specific pregnant individuals who are in fact women (for example: "Sofía is on maternity leave"). When a pregnant individual requests for gender-neutral or masculine terms, we should respect this as well (for example: "CJ is on an extended parental leave").
 
 ## Be inclusive towards all levels of ability
-
-### Use more objective and neutral words when referring to disabilities instead of words that feel stigmatizing or condescending.
-
-More objective terms are more descriptive and do not inadvertently assign negative moral value or worth to a disability.
-
-Examples include but are not limited to:
-
-* "wheelchair user" instead of "handicapped person"
-* "intellectual disability" instead of "mental retardation"
-
-### Avoid using disability-based words in negative contexts such as insults, when the disability itself isn't meant.
-
-The fact that most disability-based words are only ever used in negative contexts such as insults contributes to the harmful stigma against persons with disabilities.
-
-Certain disability-based words are even considered as offensive slurs (none of which will be mentioned in these notes for the sake of caution). If you are not sure whether a disability-based insult can be a slur, just avoid saying it.
-
-We can criticize without involving disability in our criticisms. Consider the following examples:
-
-* "That decision was *unsound*" instead of "That decision was *dumb*"
-* "The stranger has *dangerous* behavior" instead of "The stranger has *psychopathic* behavior"
-* "How could the administration be so *oblivious* to the reality?" instead of "How could the administration be so *blind* to the reality?"
-* "I feel *very bothered* over the way the books are organized" instead of "I feel *OC* [obsessive-compulsive] over the way the books are organized"
-
-### If a disabled individual uses or prefers specific words to refer to their own disability, use them and stick to those words.
-
-Disabled individuals know better about their experiences and feelings towards their own disabilities, so it's more appropriate to use their own words rather than guess.
-
-In general, there are two ways to describe disability:
-
-1. *People-first language* (for example: "person with epilepsy"), which seeks to emphasize the personhood of those who are dehumanized because of their disabilities.
-2. *Disability-first language* (for example: "epileptic person"), which seeks to emphasize the unique experiences and perspectives brought by being disabled, while bringing with it the basic assumption that disabled people are people, too.
-
-Many individuals (including myself) do not know which type of language each disability community prefers. However, we can inform ourselves through:
-
-* observing whether the community and their advocates use disability-first or people-first language
-* asking someone with disability what kind of language they would want to be used for themselves and for their community
-* exposing ourselves to media and spaces with persons with various types of disabilities.
-
-### Remember that some disabilities are hidden, and they deserve to be accommodated the same way as physical disabilities.
-
-Most of us have been led to believe that disability can only be physical, like when someone is on a wheelchair, wears a hearing aid, or walks with a cane.
-
-In fact, disability can also refer to conditions that do not manifest physically but heavily affect daily living in a way that is not expected of individuals without disabilities. They are called *hidden disabilities*.
-
-Everyone doesn't have to appear visibly disabled to be given accommodations. Everyone doesn't have to declare themselves as disabled to be given accommodations either.
-
-If someone asks for any form of accommodation, like videos with subtitles or extra time doing tasks, give it to them as much as your resources allow.
-
-Avoid asking or assuming why they would request such accommodation. Rather, let them be the one to bring up why they are asking for it.
-
-However, if you do need to ask questions to be able to provide the accommodations (like preferred subtitle language or how much extra time for tasks), then feel free to ask them in the most considerate way.
 
 ### Make or provide videos with subtitles and/or sign language interpretation.
 
@@ -205,7 +162,7 @@ The lack of accessible information is a social issue that is not as widely discu
 
 If life-saving information like disaster and public health announcements are not made accessible, the Deaf will be more prone to injuries and death than non-Deaf individuals.
 
-In addition, while playing videos at a high volume in shared spaces (whether public or private) is a common practice, some consider it impolite. Some just want silence, while others do not want to hear potentially triggering words and topics, and they would be put in an uncomfortable situation if they could not control the noise.
+In addition, while playing videos at a high volume in shared spaces (whether public or private) is a common practice, some consider it impolite. Some just want silence, while others do not want to hear potentially triggering sounds, words and/or topics, and they would be put in an uncomfortable situation if they could not control the noise.
 
 Avoid providing videos that contain neither sign language interpretation nor subtitles, so that users who are not willing or able to hear audio do not miss important spoken content. It also allows videos to be played while muted or at a low volume without sacrificing information.
 
@@ -231,9 +188,60 @@ This avoids misunderstandings and is also mindful of the diverse language profic
 
 Avoid writing long paragraphs and start breaking them down into smaller ones. Some individuals find long paragraphs hard to read for various reasons. Smaller paragraphs are also more accessible, approachable, and visually appealing, which is good for publicity and marketing.
 
-If the text editor allows for formatting, emphasize important information using **Sentence-case bold face** instead of ALL CAPS. Sentence case is generally more readable than LONG SENTENCES WRITTEN IN ALL CAPS, which helps individuals with visual and learning disabilities.
+If the text editor allows for formatting, emphasize important information using **Sentence-case bold face** instead of ALL CAPS. The varying letter forms in sentence case make it generally more readable than LONG SENTENCES WRITTEN IN ALL CAPS, WHICH LOOK BOXY AND MONOTONOUS. Better readability helps individuals with visual and learning disabilities.
 
-Avoid emphasizing important information using color alone because color-blind individuals might have a hard time distinguishing them. Consider adding other means of distinguishing text and figures such as **bold** and/or *italic* formatting and filling charts with different patterns for each data (for example: vertical stripes, then horizontal stripes, then crossed stripes).
+Avoid emphasizing important information using color alone because individuals with color vision deficiencies might have a hard time distinguishing them. Consider adding other means of distinguishing text and figures such as **bold** and/or *italic* formatting and filling charts with different patterns for each data (for example: vertical stripes, then horizontal stripes, then crossed stripes).
+
+### Remember that some disabilities are hidden, and they deserve to be accommodated the same way as physical disabilities.
+
+Most of us have been led to believe that disability can only be physical, like when someone is on a wheelchair, wears a hearing aid, or walks with a cane.
+
+In fact, disability can also refer to conditions that do not manifest physically but heavily affect daily living in a way that is not expected of individuals without disabilities. They are called *hidden disabilities*.
+
+Everyone doesn't have to appear visibly disabled to be given accommodations. Everyone doesn't have to declare themselves as disabled to be given accommodations either.
+
+If someone asks for any form of accommodation, like videos with subtitles or extra time doing tasks, give it to them as much as your resources allow.
+
+Avoid asking or assuming why they would request such accommodation. Rather, let them be the one to bring up why they are asking for it.
+
+However, if you do need to ask questions to be able to provide the accommodations (like preferred subtitle language or how much extra time for tasks), then feel free to ask them in the most considerate way.
+
+### If a disabled individual uses or prefers specific words to refer to their own disability, use them and stick to those words.
+
+Disabled individuals know better about their experiences and feelings towards their own disabilities, so it's more appropriate to use their own words rather than us guessing these words.
+
+In general, there are two ways to describe disability:
+
+1. *People-first language* (for example: "person with epilepsy"), which seeks to emphasize the personhood of those who are dehumanized because of their disabilities.
+2. *Disability-first language* (for example: "epileptic person"), which seeks to emphasize the unique experiences and perspectives brought by being disabled, while bringing with it the basic assumption that disabled people are people, too.
+
+Many individuals (including myself) do not know which type of language each disability community prefers. However, we can inform ourselves through:
+
+* observing whether the community and their advocates use disability-first or people-first language
+* asking someone with disability what kind of language they would want to be used for themselves and for their community
+* exposing ourselves to media and spaces with persons with various types of disabilities.
+
+### Use more objective and neutral words when referring to disabilities instead of words that feel stigmatizing or condescending.
+
+More objective terms are more descriptive and do not inadvertently assign negative moral value or worth to a disability.
+
+Examples include but are not limited to:
+
+* "wheelchair user" instead of "handicapped person"
+* "intellectual disability" instead of "mental retardation"
+
+### Avoid using disability-based words in negative contexts such as insults, when the disability itself isn't meant.
+
+The fact that most disability-based words are only ever used in negative contexts such as insults contributes to the harmful stigma against persons with disabilities.
+
+Certain disability-based words are even considered as offensive slurs (none of which will be mentioned in these notes for the sake of caution). If you are not sure whether a disability-based insult can be a slur, just avoid saying it.
+
+We can criticize without involving disability in our criticisms. Consider the following examples:
+
+* "That decision was *unsound*" instead of "That decision was *dumb*"
+* "The stranger has *dangerous* behavior" instead of "The stranger has *psychopathic* behavior"
+* "How could the administration be so *oblivious* to the reality?" instead of "How could the administration be so *blind* to the reality?"
+* "I feel *very bothered* over the way the books are organized" instead of "I feel *OC* [obsessive-compulsive] over the way the books are organized"
 
 ## Be inclusive towards all needs and preferences
 
@@ -249,7 +257,7 @@ It would be more convenient and productive in the long run to let individuals le
 
 ### Organize inclusive events so that everyone can have fun.
 
-When organizing events, consider the dietary needs of each attendee because they differ based on health, cultural, religious, and environmental considerations. Consider as well if the venue has at least one gender-neutral and wheelchair-accessible bathroom.
+When organizing events, consider the dietary needs of each attendee because they differ based on health, cultural, religious, and environmental considerations. Consider as well if the venue has at least one all-gender and wheelchair-accessible bathroom.
 
 If there is a dress code, make it theme-based (for example: business casual, summer outfits, or neon colors) and do not segregate based on genders nor imply that only a certain gender can wear something. It would be enough to illustrate what can and cannot be worn and then let attendees figure out on their own what they would like to wear.
 
@@ -258,6 +266,8 @@ If there is a dress code, make it theme-based (for example: business casual, sum
 ### Practice inclusive actions as much as you can both in your professional and personal life.
 
 The whole point of DE&I is to normalize actions which eliminate negative biases that hurt marginalized individuals, so that they feel more empowered to contribute to society the way they are and not the way privileged individuals expect them to be.
+
+Don't stop at being conscious just for the sake of not offending a specific person or people, while relapsing to old habits whenever these people are away. Think of the deeper reason behind being conscious, and then practice consciousness as much as you can, regardless of the people you interact with.
 
 You never know if the next individuals you meet are marginalized, so it's good to be actively conscious. Err on the side of caution if you must!
 

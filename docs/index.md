@@ -1,29 +1,34 @@
 ---
 layout: default
-title: Hi, I'm Jamie!
+title: Hi, I'm Jamie
 description: Yes, you can call me by my first name only. In fact, I prefer it!
 ---
 
-![An illustration of Jamie, a person with medium-tone skin, curly black hair, and thick sideburns and goatee. They are wearing a transgender pride pin and the illustration's background shows the agender pride flag.](./assets/jamie_picrew_via_pepperjackets.jpg)
+## An approximation of my appearance
 
-This icon is created from [☆ friend maker ★ by Rowan (pepperjackets)](https://picrew.me/image_maker/1322863) via Picrew.
+* For privacy reasons, I don't want my face to be out there on the internet, but I still want to give anyone an idea of how I look like in real life
+* Credits: this icon is created from [☆ friend maker ★ by Rowan (pepperjackets)](https://picrew.me/image_maker/1322863) via Picrew
 
-## My pronouns are *they/them/theirs*
+![An illustration of Jamie, a person with medium-tone skin, curly black hair, and thick sideburns and goatee. They are wearing a transgender pride pin and the illustration's background shows the demiboy pride flag.](./assets/jamie_picrew_via_pepperjackets.png)
 
-* *He/him/his* is also okay for me in some cases, but I highly prefer *they/them/theirs*
-* See how *they/them/theirs* is [used in sentences](./my-pronouns.md)
+## My pronouns are *he/him/his* and *they/them/theirs*
+
+* Both are equally okay for me, but *they/them/theirs* would be really nice so that we can get used to using this pronoun set as singular
+* See how my pronouns are [used in sentences](./my-pronouns.md)
+* I share my pronouns as a sign of respect—[read more about why this is important](https://lgbtqia.ucdavis.edu/educated/pronouns-inclusive-language)
+* It would be lovely to refer to me using gender-neutral words as much as possible
 
 ## What I do
 
 * Five years of professional work in data, including:
-    * Three years (and counting) of data engineering
+    * Three years (and counting) of data engineering and data content management
     * Two years of data gathering and verification right out of university
-* Academic background in social sciences
-    * Unrelated to my current work, but I'm still proud of it because it shows how flexible careers can be for those who keep an open mind
+* Education and learning
+    * My university degree is in social sciences which is quite far from my current line of work, but I'm still proud of it because it shows how flexible careers can be for those who keep an open mind
+    * I'm currently upskilling with tech courses and certifications—check out the [courses I've taken](https://learn.microsoft.com/en-ca/users/jamiegcan)
 * Hobbies
     * Free or low-cost exercise
-    * Photography
-    * Photo and video editing (posters, slideshows, informational visuals, memes, etc.)
+    * Photography, photo and video editing (I'm not the most creative out there, but I like challenging my attention to detail this way)
 
 ## What I believe in
 
@@ -31,7 +36,7 @@ This icon is created from [☆ friend maker ★ by Rowan (pepperjackets)](https:
 * Intersectional and interdisciplinary approaches to things
 * Accessibility of information and opportunities
 * AI and human literacy with ethics in mind
-* Authenticity, transparency, and good communication
+* Authenticity, transparency, good and honest communication
 
 ## Where I am
 
@@ -41,12 +46,12 @@ This icon is created from [☆ friend maker ★ by Rowan (pepperjackets)](https:
 
 ## Where I want to be
 
-* Working towards settling permanently in Canada
-* I live, work, and do my societal obligations best as *I am*, not what the state *thinks I should be*
+* Working towards settling permanently somewhere else with more progressive laws and society
+* I live, work, and do my societal obligations best as *I am*, not what anyone else *thinks I should be*
 
 ## Links
 
-I'm not quite active on social media for privacy reasons, but if we get along we can chat whenever we can or work on things together!
+I'm not quite active on social media (also for privacy reasons), but if we get along we can chat whenever we can or work on things together!
 
 I go by **@jamiegcan** on these platforms:
 

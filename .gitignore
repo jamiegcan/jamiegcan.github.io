@@ -1,4 +1,14 @@
-.jekyll-cache/
-.sass-cache/
-_site/
+.*
+.gitignore
+_posts
+_site
+.bundle
+.sass-cache
+.jekyll-cache
+.jekyll-metadata
 .markdownlint.json
+vendor
+Gemfile.lock
+about.markdown
+index.markdown
+404.html
