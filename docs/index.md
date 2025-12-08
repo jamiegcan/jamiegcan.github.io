@@ -20,19 +20,22 @@ description: Yes, you can call me by my first name only. In fact, I prefer it!
 
 ## What I do
 
-* Five years of professional work in data, including:
-    * Three years (and counting) of data engineering and data content management
-    * Two years of data gathering and verification right out of university
+* Six years of professional work in data, including:
+    * Four years (and counting) of large-scale data management
+    * Two years of fast-paced data gathering and verification right out of university
 * Education and learning
     * My university degree is in social sciences which is quite far from my current line of work, but I'm still proud of it because it shows how flexible careers can be for those who keep an open mind
     * I'm currently upskilling with tech courses and certifications—check out the [courses I've taken](https://learn.microsoft.com/en-ca/users/jamiegcan)
+    * From time to time I also work on some personal projects including:
+        * [A commemorative project](https://github.com/jamiegcan/a-place-for-salvador-allende) that translates a series of webpages into organized data and visualizations
+        * [This very webpage](https://github.com/jamiegcan/jamiegcan.github.io) (I used to use a drag-and-drop webpage maker, but I decided I wanted something more customizable)
 * Hobbies
     * Free or low-cost exercise
     * Photography, photo and video editing (I'm not the most creative out there, but I like challenging my attention to detail this way)
 
 ## What I believe in
 
-* Diversity, equity, and inclusion (Try some [concrete actions towards DE&I](./dei-quick-guide.md) now!)
+* Diversity, equity, and inclusion (Check out my notes on [concrete actions towards DE&I](./dei-quick-guide.md))
 * Intersectional and interdisciplinary approaches to things
 * Accessibility of information and opportunities
 * AI and human literacy with ethics in mind

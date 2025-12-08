@@ -2,9 +2,11 @@
 
 My profile webpage is live at [**jamiegcan.github.io**](https://jamiegcan.github.io/)!
 
-It's an "about me" page for now, but I plan to add my certifications and projects soon.
+It's an "about me" page that seeks to be more comprehensive and expressive than my CV or LinkedIn page, without repeating what I've already written there.
 
 The published files of the webpage content can be found in the [`docs`](https://github.com/jamiegcan/jamiegcan.github.io/tree/main/docs) folder of the `main` branch.
+
+The webpage is proudly made to adhere to the highest level of web contrast accessibility with the help of the [WCAG Color contrast checker](https://chromewebstore.google.com/detail/wcag-color-contrast-check/plnahcmalebffmaghcpcmpaciebdhgdf) browser extension.
 
 ## Credits
 
