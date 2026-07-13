@@ -2,6 +2,7 @@
 layout: default
 title: Hi, I'm Jamie
 description: Yes, you can call me by my first name only. In fact, I prefer it!
+last_updated: 2026-07-13
 ---
 
 ## An approximation of my appearance

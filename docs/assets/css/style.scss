@@ -42,6 +42,13 @@ body {
     border-top: solid 1px #808080;
 }
 
+.site-footer-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-bottom: 1rem;
+}
+
 .site-footer-credits {
     color: #000000;
 }
