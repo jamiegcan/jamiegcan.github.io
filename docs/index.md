@@ -13,7 +13,7 @@ This website is a collection of selected work, reflections, and technical notes.
 
 ## Start here
 
-- Learn more about my background → [About](/about.md)
-- How I approach technical work → [Approach](/approach.md)
-- Examples of my work → [Work](/work.md)
-- What I'm currently learning → [Now](/now.md)
+- Learn more about my background → [About](./about.md)
+- How I approach technical work → [Approach](./approach.md)
+- Examples of my work → [Work](./work.md)
+- What I'm currently learning → [Now](./now.md)
