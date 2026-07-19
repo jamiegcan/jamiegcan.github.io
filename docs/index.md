@@ -1,8 +1,8 @@
 ---
 layout: default
 title: Hi, I'm Jamie
-description: Understanding complex systems through data, documentation, and continuous learning.
-last_updated: 2026-07-13
+description: Understanding, improving, and documenting complex systems.
+last_updated: 2026-07-19
 ---
 
 I work in data operations, SQL, data quality, and technical documentation.

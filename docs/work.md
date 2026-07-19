@@ -1,7 +1,7 @@
 ---
 layout: default
 title: My Work
-description: Understanding complex systems through data, documentation, and continuous learning.
+description: Examples of understanding, improving, and documenting complex systems in practice.
 last_updated: 2026-07-19
 ---
 
