@@ -1,8 +1,8 @@
 ---
 layout: default
-title: What Jamie is Learning Now
-description: Learning in public, one system at a time.
-last_updated: 2026-07-16
+title: Now
+description: What I'm currently learning, exploring, and thinking about.
+last_updated: 2026-07-19
 ---
 
 This page is a snapshot of what I'm currently learning, exploring, and thinking about. It changes occasionally as my interests evolve.

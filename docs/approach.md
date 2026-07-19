@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Jamie's Approach
-description: Understanding complex systems through data, documentation, and continuous learning.
-last_updated: 2026-07-16
+title: My Approach
+description: How I learn unfamiliar systems and turn understanding into improvement.
+last_updated: 2026-07-19
 ---
 
 Whenever I encounter an unfamiliar system, I rarely start by looking for shortcuts.

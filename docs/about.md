@@ -1,8 +1,8 @@
 ---
 layout: default
-title: About Jamie
-description: Understanding complex systems through data, documentation, and continuous learning.
-last_updated: 2026-07-16
+title: About Me
+description: How my background shaped the way I approach technical work.
+last_updated: 2026-07-19
 ---
 
 My academic background is in European Studies, where I spent several years studying how political institutions, economies, and international organizations interact.
